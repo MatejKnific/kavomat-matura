@@ -1,4 +1,4 @@
-coffe machine dev / control board based on esp32
+# ESP32 Coffee Machine Controller
 
 A coffee machine control board for my secondary-school graduation project. The firmware archive includes experiments with pump control, heater operation, thermistor readings and zero-cross detection.
 
